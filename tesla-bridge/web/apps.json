@@ -1,0 +1,8 @@
+[
+  { "label": "TMAP", "app": "com.skt.tmap.ku" },
+  { "label": "카카오내비", "app": "com.locnall.KimGiSa" },
+  { "label": "네이버지도", "app": "com.nhn.android.nmap" },
+  { "label": "YouTube", "app": "com.google.android.youtube" },
+  { "label": "YT Music", "app": "com.google.android.apps.youtube.music" },
+  { "label": "멜론", "app": "com.iloen.melon" }
+]

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>Tesla Bridge</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav id="bar">
+  <button data-key="back" title="뒤로">◀</button>
+  <button data-key="home" title="홈">●</button>
+  <button data-key="recent" title="최근 앱">▢</button>
+  <button id="kbd" title="텍스트 입력">가</button>
+  <div id="apps"></div>
+  <div class="spacer"></div>
+  <button id="fs" title="전체화면">⛶</button>
+  <div id="stat">-</div>
+</nav>
+<main id="stage">
+  <canvas id="canvas" hidden></canvas>
+  <video id="video" muted playsinline hidden></video>
+</main>
+<div id="overlay">
+  <div class="card">
+    <h1>Tesla Bridge</h1>
+    <p id="msg">휴대폰의 앱을 이 화면에 띄웁니다.</p>
+    <button id="start">탭하여 시작</button>
+    <p class="hint"><a href="diag.html">브라우저 호환성 점검</a></p>
+  </div>
+</div>
+<div id="textbox" hidden>
+  <form class="card" id="textform">
+    <input id="textinput" autocomplete="off" placeholder="검색어 입력 (한글 가능)">
+    <div class="row"><button type="submit">입력</button><button type="button" id="textcancel">취소</button></div>
+  </form>
+</div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

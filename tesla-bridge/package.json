@@ -1,0 +1,11 @@
+{
+  "name": "tesla-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Show Android apps on the Tesla in-car browser via scrcpy-server virtual display",
+  "scripts": {
+    "start": "node relay/relay.js",
+    "test": "node test/adb-args.cjs && node test/e2e.cjs"
+  },
+  "engines": { "node": ">=18" }
+}

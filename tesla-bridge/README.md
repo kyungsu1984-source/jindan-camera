@@ -4,6 +4,24 @@
 
 > 현재 단계는 **Termux 기반 프로토타입**입니다. 별도 앱 설치 없이 기술적 위험 요소(차량 브라우저 디코딩, 터치, 소리, 네트워크)를 먼저 검증하는 것이 목적이며, 검증이 끝나면 같은 웹 클라이언트를 그대로 쓰는 정식 안드로이드 앱으로 옮깁니다(맨 아래 로드맵 참고).
 
+## 노트북에서 한 줄로 설치 (휴대폰 USB 테스트용)
+
+관리자 권한 없이 사용자 폴더에 앱, Node.js, adb, scrcpy-server를 모두 받아 둡니다.
+
+**Windows**: 시작 메뉴에서 PowerShell을 열고 아래 한 줄을 붙여넣습니다. 끝나면 바탕화면에 `Tesla Bridge` 바로가기가 생깁니다.
+
+```powershell
+powershell -ExecutionPolicy Bypass -c "irm https://raw.githubusercontent.com/kyungsu1984-source/jindan-camera/main/tesla-bridge/setup-windows.ps1 | iex"
+```
+
+**Mac**: 터미널을 열고 아래 한 줄을 붙여넣습니다. 끝나면 `~/tesla-bridge/run.command`를 더블클릭합니다.
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/kyungsu1984-source/jindan-camera/main/tesla-bridge/setup-mac.sh | bash
+```
+
+실행 전에 휴대폰의 **USB 디버깅**을 켜고 USB로 연결한 뒤, 휴대폰에 뜨는 허용 창을 승인하세요. 실행하면 브라우저가 `http://localhost:8080/?mode=mse`로 자동으로 열립니다. 삼성 휴대폰을 Windows에서 쓸 때는 삼성 USB 드라이버가 필요할 수 있습니다.
+
 ## 동작 구조
 
 ```
